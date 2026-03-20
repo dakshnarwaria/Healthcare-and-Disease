@@ -1,0 +1,154 @@
+
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B600%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<title>Outbreaks</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-50: #eef6ff;
+        --primary-100: #dbe9fe;
+        --primary-200: #bfd8fe;
+        --primary-300: #93bbfd;
+        --primary-400: #6098fa;
+        --primary-500: #3b82f6;
+        --primary-600: #2563eb;
+        --primary-700: #1d4ed8;
+        --primary-800: #1e40af;
+        --primary-900: #1e3a8a;
+      }
+    </style>
+</head>
+<body class="bg-[#111827] dark">
+<div class="relative flex size-full min-h-screen flex-col" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#1f2937] px-10 py-4">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-white">
+<svg class="size-8 text-[var(--primary-500)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 4H17.3334V17.3334H30.6666V30.6666H44V44H4V4Z" fill="currentColor"></path>
+</svg>
+<h2 class="text-white text-xl font-bold leading-tight tracking-tight">HealthFirst</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Overview</a>
+<a class="text-white text-sm font-semibold leading-normal" href="#">Alerts</a>
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Resources</a>
+<a class="text-gray-300 hover:text-white text-sm font-medium leading-normal transition-colors" href="#">Community</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<label class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"> search </span>
+<input class="form-input w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-0 focus:ring-2 focus:ring-[var(--primary-500)] border-none bg-gray-800 focus:border-none h-10 placeholder:text-gray-400 px-4 pl-10 text-sm font-normal leading-normal" placeholder="Search" value=""/>
+</label>
+<button class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-md bg-gray-800 text-gray-300 hover:bg-gray-700 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-xl"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD3sRnqz9ZBmWutHK-nCNhOA7fKBdhugOI-4Jyqj6JvM2gcx-DWJmnQ5EsBe1YbBV8EBixwkkBmTPqCGQ9Ugw18rmHnHEbOUNZq9LQWTpKlgGLDEXvnJ7LKcsWdxXcbS3puktMsA7LvI72MKfFMRJ2GBluPxwQjv6vaQsIzr7YodVnLlhsEdCBGIA_F83WPqa5GKFPE_hh1guAWWfubhvb4x5tn2DzP4TkNEo7PbLgLaU79OyEwZrsRnRBjFkcHs-V0ljS4z4fMlA");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 lg:px-8 py-8">
+<div class="mx-auto max-w-7xl">
+<div class="mb-8 text-center">
+<h1 class="text-white tracking-tight text-3xl sm:text-4xl font-bold leading-tight">Outbreak Alerts: Real-Time Map</h1>
+<p class="text-gray-400 text-lg font-normal leading-normal mt-2">Interactive map showing the geographical spread of outbreaks across India.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2">
+<div class="w-full h-[600px] bg-gray-800 rounded-lg flex items-center justify-center p-4">
+<img alt="Interactive map of India showing outbreak locations." class="max-w-full max-h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU8YjomEh_LW7EGtAuN-u9B36VM-BDsBubDkAdQN7j0CyT9guXnHOcMp5K5-tP8sZknSdHv9y82W6romZZ8fIX1pa-F3R5k7_ZYVwa85E7GzkdtRFlDm5524PqaH7i8psBvCiLkoS6_u0QuoZSitSO6Wprn_RW75Udj0u1Zo2gyesscaeHlOqP6bfF1G6d1gHWG3zDD6bq7xpzP6Kzv7Pu_WrLfw3wIiZg9zgViKESFsUSbG3MBGjX7ZZGNimGwBAIN4Ro-m8Nig"/>
+</div>
+</div>
+<div class="flex flex-col gap-8">
+<div>
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight mb-4">Latest News</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-4 rounded-lg bg-gray-800 p-4">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-md flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXDXSJfeit_I1CLBznpWad6a8dHGbRb1RRCPmKixMTr2njSekHbBJLd_VE8ynYP_MmZiNG2axs5ByGzrwd8uw5GUuKjl6TTBzJYVVmeWxCZcLokwdLuphkPxnaHHkbCgwkNYIR6a7aE2ViedRK8zcgen4-wtN5YyqZMl-P3uPkStBRK5PDeTdBQTQb9LbQWzemeuykzzw2QXbOoUNZcrFXw6BevAZJJmHPIjcYh0ZhGxvbP48_EEzBZcN2-gWwT2Z_voAIOruw7A");'></div>
+<div class="flex-1">
+<p class="text-white text-base font-semibold leading-tight mb-1">New Dengue Strain in Maharashtra</p>
+<p class="text-gray-400 text-sm font-normal leading-normal">Authorities confirm a new variant, prompting immediate control measures.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 rounded-lg bg-gray-800 p-4">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-cover rounded-md flex-shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuArUqQfji7a_uC8Xke33-Nd0m5e2qPI_SnbspKHoYEShxl8AhvxrhlVl76gkgQCagOd8G-D31UnjIyNVo1JVlG5QuDzxAW5zucKfYJM9b_cXSGh5oJ81EVRQzRWKtL4Zu0hDemzAjoRJGmg5vjXeceq1GsMb7gpxVNTK2ltHAaG_M1vfmNzWl-RXACP4ITTGa7kayW_okcbNk4e2Hidz0rWjEH1IlJBO77cyn1L5utXZd56DBsuIjjSpTzCinrqNWAibl8Vt-sHBA");'></div>
+<div class="flex-1">
+<p class="text-white text-base font-semibold leading-tight mb-1">Cholera Spike in Delhi</p>
+<p class="text-gray-400 text-sm font-normal leading-normal">Significant rise reported. Residents advised to ensure water is purified.</p>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight mb-4">Cases by Region</h2>
+<div class="overflow-x-auto rounded-lg border border-gray-700 bg-gray-800 max-h-80">
+<table class="w-full text-left">
+<thead class="bg-gray-700/50 sticky top-0">
+<tr>
+<th class="px-4 py-3 text-left text-white text-xs font-semibold leading-normal uppercase tracking-wider">Region</th>
+<th class="px-4 py-3 text-left text-white text-xs font-semibold leading-normal uppercase tracking-wider">Cases</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-700">
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Maharashtra</td>
+<td class="px-4 py-3 whitespace-nowrap text-red-400 text-sm font-semibold leading-normal">1,523</td>
+</tr>
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Delhi</td>
+<td class="px-4 py-3 whitespace-nowrap text-red-400 text-sm font-semibold leading-normal">1,189</td>
+</tr>
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Kerala</td>
+<td class="px-4 py-3 whitespace-nowrap text-orange-400 text-sm font-semibold leading-normal">976</td>
+</tr>
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Tamil Nadu</td>
+<td class="px-4 py-3 whitespace-nowrap text-orange-400 text-sm font-semibold leading-normal">854</td>
+</tr>
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Uttar Pradesh</td>
+<td class="px-4 py-3 whitespace-nowrap text-yellow-400 text-sm font-semibold leading-normal">732</td>
+</tr>
+<tr>
+<td class="px-4 py-3 whitespace-nowrap text-white text-sm font-medium leading-normal">Karnataka</td>
+<td class="px-4 py-3 whitespace-nowrap text-yellow-400 text-sm font-semibold leading-normal">650</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<h2 class="text-white text-2xl font-bold leading-tight tracking-tight mb-6 text-center">Solutions &amp; Preventive Measures</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="rounded-lg bg-gray-800 p-6">
+<h3 class="text-white text-lg font-semibold leading-tight mb-2">Vaccination Info</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Find details on available vaccines, eligibility, and centers near you.</p>
+</div>
+<div class="rounded-lg bg-gray-800 p-6">
+<h3 class="text-white text-lg font-semibold leading-tight mb-2">Hygiene Practices</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Learn effective handwashing, respiratory etiquette, and cleaning protocols.</p>
+</div>
+<div class="rounded-lg bg-gray-800 p-6">
+<h3 class="text-white text-lg font-semibold leading-tight mb-2">Travel Advisories</h3>
+<p class="text-gray-400 text-sm font-normal leading-normal">Stay updated on restrictions, quarantine rules, and travel safety.</p>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center text-gray-400 text-sm">
+<p>
+                For more detailed information and resources, please visit our <a class="text-[var(--primary-400)] hover:underline" href="#">Resources section</a> or
+                <a class="text-[var(--primary-400)] hover:underline" href="#">contact our support team</a>.
+              </p>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

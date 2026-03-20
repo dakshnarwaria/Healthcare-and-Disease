@@ -1,0 +1,84 @@
+
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Public+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<title>Reporting</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<meta charset="utf-8"/>
+</head>
+<body class="bg-gray-900 font-sans text-white">
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden" style="--checkbox-tick-svg: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(255,255,255)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e'); --select-button-svg: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(157,166,185)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-800 px-10 py-4">
+<div class="flex items-center gap-4">
+<div class="size-8 text-[#0d40a5]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold">HealthFirst</h2>
+</div>
+<nav class="flex items-center gap-8">
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Resources</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">About</a>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-gray-800 text-gray-300 hover:bg-gray-700 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"></path>
+</svg>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD1WNLbsYV0fZOz3QrHSC6L5GzMBemsyIQt8gBJHvOHAboqssgmZZn8HpyV3mLEln4kml0YefZXG5IsS5NFbtuRgEOYHB6RlISNfqs7Wt9Lr5X4krbvN-M9v30WQ73p6Z3rEQ6RedmA5t8awKSQjFU61snDm3BxLgVeRuuXob-C6uEYkMsIVxdwMqJa9yzgAwM9fDb4ItyKxVYoLCMO3lv_FuLCyPp85TQWc1120bh0MH6hE-impn2cwQe8hB8_9q-0uayLiQ_fZg");'></div>
+</nav>
+</header>
+<main class="flex flex-1 justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg space-y-8">
+<div class="text-center">
+<h1 class="text-4xl font-bold tracking-tight">Anonymous Health Reporting</h1>
+<p class="mt-4 text-lg text-gray-400">Report symptoms anonymously to help us track potential outbreaks. Your data assists public health efforts.</p>
+</div>
+<form class="space-y-6 bg-gray-800 p-8 rounded-lg shadow-lg">
+<div class="space-y-4">
+<label class="block text-sm font-medium text-gray-300" for="age-group">Age Group</label>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[#0d40a5] border border-gray-700 bg-gray-900 h-12 bg-[image:--select-button-svg] placeholder:text-gray-500 px-4 text-base" id="age-group">
+<option disabled="" selected="">Select your age group</option>
+<option value="0-17">0-17</option>
+<option value="18-34">18-34</option>
+<option value="35-49">35-49</option>
+<option value="50-64">50-64</option>
+<option value="65+">65+</option>
+</select>
+<label class="block text-sm font-medium text-gray-300" for="gender">Gender</label>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[#0d40a5] border border-gray-700 bg-gray-900 h-12 bg-[image:--select-button-svg] placeholder:text-gray-500 px-4 text-base" id="gender">
+<option disabled="" selected="">Select your gender</option>
+<option value="male">Male</option>
+<option value="female">Female</option>
+<option value="other">Other</option>
+<option value="prefer_not_to_say">Prefer not to say</option>
+</select>
+<label class="block text-sm font-medium text-gray-300" for="location">Location (Postal Code)</label>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[#0d40a5] border border-gray-700 bg-gray-900 h-12 placeholder:text-gray-500 px-4 text-base" id="location" placeholder="Enter your postal code" type="text"/>
+<label class="block text-sm font-medium text-gray-300" for="symptoms">Symptoms</label>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-md text-white focus:outline-none focus:ring-2 focus:ring-[#0d40a5] border border-gray-700 bg-gray-900 min-h-36 placeholder:text-gray-500 p-4 text-base" id="symptoms" placeholder="e.g., Fever, cough, shortness of breath..."></textarea>
+</div>
+<div class="flex items-start">
+<div class="flex h-5 items-center">
+<input class="h-4 w-4 rounded border-gray-600 bg-gray-700 text-[#0d40a5] focus:ring-[#0d40a5]" id="confirmation" name="confirmation" type="checkbox"/>
+</div>
+<div class="ml-3 text-sm">
+<label class="font-medium text-gray-300" for="confirmation">I confirm that the information provided is accurate to the best of my knowledge.</label>
+</div>
+</div>
+<button class="flex w-full justify-center rounded-md bg-[#0d40a5] py-3 px-4 text-base font-semibold text-white shadow-sm hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 transition-colors" type="submit">
+              Submit Anonymously
+            </button>
+</form>
+</div>
+</main>
+</div>
+
+</body></html>
